@@ -1,0 +1,40 @@
+{
+  "id": "zzf0nv3sxt",
+  "name": {
+    "tr": "Koleksiyonlar",
+    "en": "Collections",
+    "ar": "المجموعات"
+  },
+  "description": {
+    "tr": "Bilezik, kolye, set ve ziynet altını: ayar, gram ve işçilik bilgisiyle.",
+    "en": "Bangles, necklaces, sets and gold coins with karat, weight and labour details.",
+    "ar": "أساور وقلائد وأطقم وليرات ذهبية مع العيار والوزن والمصنعية."
+  },
+  "keyword": {
+    "tr": "22 ayar bilezik, ziynet altını, gelin seti",
+    "en": "22K bangle, gold coins, bridal set",
+    "ar": "سوار عيار 22، ليرات ذهبية، طقم عروس"
+  },
+  "path": "koleksiyonlar",
+  "icon": "diamond",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "cp3qqn",
+      "kf5gsn"
+    ],
+    "footer": []
+  },
+  "index": 1,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Koleksiyonlar",
+    "en": "Collections",
+    "ar": "المجموعات"
+  },
+  "date": "2026-12-03T14:11:59.226Z",
+  "update": "2026-12-03T21:50:57.255Z"
+}

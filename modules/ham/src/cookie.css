@@ -16,7 +16,8 @@
   animation: slideUp 0.3s ease-out;
 }
 /* Bant açıkken sayfa sonu, bandın altında kalmasın: --mx-cookie-pad cookie.js'de ölçülür */
-body:has(.cookie-banner) {
+/* :not([hidden]): modül bandı gizliyken (hidden) boşluk kalmasın */
+body:has(.cookie-banner:not([hidden])) {
   padding-bottom: max(var(--mx-cookie-pad, 0px), var(--mx-chat-pad, 0px));
 }
 @keyframes slideUp {
@@ -193,12 +194,32 @@ body:has(.cookie-banner) {
     bottom: 12px;
     padding: 16px;
   }
+  /* 20 Kas 2026: mobilde bant kompakt — metin en çok 3 satır, üç düğme TEK satırda (eskiden alt alta 249 px tutuyor, altta büyük boşluk bırakıyordu) */
+  .cookie-banner > div:first-child {
+    font-size: 13px;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
   .cookie-banner-buttons {
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.3fr;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .cookie-banner-buttons .cookie-btn {
+    width: 100%;
+    flex: none;
+    padding: 6px 4px;
+    min-height: 44px;
+    font-size: 12.5px;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
   }
   .cookie-btn {
     width: 100%;
-    /* Sutun duzeninde flex-basis yukseklik olur (120px) — dugmeler dev gorunuyordu */
     flex: 0 0 auto;
   }
   .cookie-reopen {

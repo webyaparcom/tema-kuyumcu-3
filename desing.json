@@ -1,26 +1,26 @@
 {
   "header": [
     "k8db01",
-    "tbbap4"
+    "n95ce2"
   ],
   "body": [
-    "g6ocvb",
-    "71gznm",
-    "jywupc",
-    "hpbofb",
-    "1kb49r"
+    "vh2hx4",
+    "gp3os8",
+    "gb12a6",
+    "cp3qqn",
+    "t0rado"
   ],
   "footer": [
-    "0s9g5z",
+    "pyqtyc",
     "0krasc"
   ],
   "headerdefault": [
     "k8db01",
-    "tbbap4"
+    "n95ce2"
   ],
   "bodydefault": [],
   "footerdefault": [
-    "0s9g5z",
+    "pyqtyc",
     "0krasc"
   ],
   "headtop": "",
@@ -33,19 +33,19 @@
       },
       {
         "name": "--color2--",
-        "value": "#FBEFF0"
+        "value": "#F6F1EB"
       },
       {
         "name": "--bg--",
-        "value": "#F7F2EA"
+        "value": "#FFFFFF"
       },
       {
         "name": "--text--",
-        "value": "#22161A"
+        "value": "#2B2520"
       },
       {
         "name": "--button--",
-        "value": "#C73549"
+        "value": "#9C5A1C"
       },
       {
         "name": "--buttonText--",
@@ -55,27 +55,27 @@
     "dark": [
       {
         "name": "--color1--",
-        "value": "#161A21"
+        "value": "#1B1F27"
       },
       {
         "name": "--color2--",
-        "value": "#1B2029"
+        "value": "#20242C"
       },
       {
         "name": "--bg--",
-        "value": "#0E1116"
+        "value": "#181411"
       },
       {
         "name": "--text--",
-        "value": "#F0EEEA"
+        "value": "#F1E7DC"
       },
       {
         "name": "--button--",
-        "value": "#CF5162"
+        "value": "#E0995A"
       },
       {
         "name": "--buttonText--",
-        "value": "#0E1116"
+        "value": "#181411"
       }
     ]
   }

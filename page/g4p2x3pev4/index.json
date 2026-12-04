@@ -1,0 +1,40 @@
+{
+  "id": "g4p2x3pev4",
+  "name": {
+    "tr": "Şubeler",
+    "en": "Branches",
+    "ar": "الفروع"
+  },
+  "description": {
+    "tr": "Kapalıçarşı merkez, Nilüfer şubesi ve atölye adresleri.",
+    "en": "Addresses of the Grand Bazaar main shop, Nilufer branch and the workshop.",
+    "ar": "عناوين المتجر الرئيسي في السوق المسقوف وفرع نيلوفر والورشة."
+  },
+  "keyword": {
+    "tr": "kuyumcu şube, Nilüfer kuyumcu, Bursa",
+    "en": "jeweller branch, Nilufer, Bursa",
+    "ar": "فرع صائغ، نيلوفر، بورصة"
+  },
+  "path": "subeler",
+  "icon": "storefront",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "t0rado",
+      "k8mp01"
+    ],
+    "footer": []
+  },
+  "index": 4,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Şubeler",
+    "en": "Branches",
+    "ar": "الفروع"
+  },
+  "date": "2026-12-03T14:11:59.243Z",
+  "update": "2026-12-03T21:50:57.266Z"
+}
