@@ -2,9 +2,9 @@
   "order": false,
   "user": false,
   "description": {
-    "tr": "Sarraf Hüsnü Usta: Bursa Kapalıçarşı'da 1968'den beri takı tamiri, yüzük ölçü ayarı, özel tasarım ve altın alım-satım; üç şube. Demo site, içerik kurgusaldır.",
-    "en": "Sarraf Hüsnü Usta: jewellery repair, ring resizing, custom design and gold trading in the Bursa Grand Bazaar since 1968; three branches. Demo site, fictional content.",
-    "ar": "Sarraf Hüsnü Usta: تصليح المجوهرات وتعديل مقاس الخواتم والتصميم الخاص وتجارة الذهب في السوق المسقوف ببورصة منذ 1968؛ ثلاثة فروع. موقع تجريبي ومحتوى افتراضي.",
+    "tr": "Cevdet Mücevherat: Bursa Kapalıçarşı'da 1968'den beri takı tamiri, yüzük ölçü ayarı, özel tasarım ve altın alım-satım; üç şube. Demo site, içerik kurgusaldır.",
+    "en": "Cevdet Mücevherat: jewellery repair, ring resizing, custom design and gold trading in the Bursa Grand Bazaar since 1968; three branches. Demo site, fictional content.",
+    "ar": "Cevdet Mücevherat: تصليح المجوهرات وتعديل مقاس الخواتم والتصميم الخاص وتجارة الذهب في السوق المسقوف ببورصة منذ 1968؛ ثلاثة فروع. موقع تجريبي ومحتوى افتراضي.",
     "de": "Lal Kuyum Atölyesi: handgefertigtes Gold im Kupferschmiede-Basar; Ringe nach Maß, Armbandreparatur, Goldbewertung und Ankauf. Demo-Website; die Preise sind symbolisch, der Inhalt ist fiktiv.",
     "ru": "Lal Kuyum Atölyesi: золото ручной работы на базаре медников; кольца по меркам, ремонт браслетов, оценка и скупка золота. Демо-сайт; цены условные, содержание вымышлено."
   },
@@ -16,7 +16,7 @@
     "ru": "Ювелир, ручная работа из золота, кольцо на заказ, оценка золота, выкуп золота, Газиантеп"
   },
   "category": "Kurumsal",
-  "name": "Sarraf Hüsnü Usta",
+  "name": "Cevdet Mücevherat",
   "domain": "kuyumcu-3.webyapar.com",
   "langs": {
     "tr": true,
