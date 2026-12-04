@@ -1,30 +1,30 @@
 {
   "id": "gsdfa99hyl",
   "name": {
-    "tr": "Ekspertiz",
-    "en": "Appraisal",
-    "ar": "التقييم",
+    "tr": "Teklif al",
+    "en": "Get a quote",
+    "ar": "اطلب عرض سعر",
     "de": "Gutachten",
     "ru": "Экспертиза"
   },
   "description": {
-    "tr": "Altın ekspertizi ve bozdurma talebi (demo).",
-    "en": "Gold appraisal and buy-back request (demo).",
-    "ar": "طلب تقييم الذهب وبيعه (تجريبي).",
+    "tr": "",
+    "en": "",
+    "ar": "",
     "de": "Goldschätzung und Ankaufsanfrage (Demo).",
     "ru": "Оценка золота и запрос на выкуп (демо)."
   },
   "keyword": {
-    "tr": "altın ekspertizi, bozdurma",
-    "en": "gold appraisal, buy-back",
-    "ar": "تقييم الذهب، بيع الذهب",
+    "tr": "",
+    "en": "",
+    "ar": "",
     "de": "Goldgutachten, Ankauf",
     "ru": "оценка золота, скупка"
   },
   "path": "teklif-al",
   "icon": "balance",
   "category": "",
-  "status": "play",
+  "status": "pause",
   "desing": {
     "header": [],
     "body": [
@@ -33,16 +33,16 @@
     ],
     "footer": []
   },
-  "index": 2,
+  "index": 6,
   "url": "",
   "text": {},
   "title": {
-    "tr": "Ekspertiz",
-    "en": "Appraisal",
-    "ar": "التقييم",
+    "tr": "Teklif al",
+    "en": "Get a quote",
+    "ar": "اطلب عرض سعر",
     "de": "Gutachten",
     "ru": "Экспертиза"
   },
   "date": "2026-11-16T16:04:58.390Z",
-  "update": "2026-11-16T16:19:50.257Z"
+  "update": "2026-12-03T21:50:57.275Z"
 }

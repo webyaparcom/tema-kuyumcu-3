@@ -3626,6 +3626,1583 @@
       "path": "galeri-buyutec",
       "local": "body",
       "index": 19
+    },
+    {
+      "name": "Üst Alt Çubuk — mobilde ekranın altında sabit sekme çubuğu",
+      "description": "Geniş ekranda logo, menü, dil ve düğme tek satır. Telefonda menü başparmak bölgesine iner: ekranın altında sabit, ikonlu ilk dört sayfa + «Menü» sekmesi; Menü alttan kayan bir sayfa (sheet) açar: iki sütun sayfa kutuları, telefon, e-posta, dil. JS yoksa üstte sarılan liste. Hamburger üstte değil, uygulamalardaki gibi altta sekme çubuğu: tek elle kullanım, sayfalar her an görünür; menü alttan açılan sayfa. Sayfalar site sayfalarından, dil seçici {{langbar}}, logo {{logo}}. Mobil menü erişilebilir (aria-expanded, Esc, odak). Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
+      "version": "1.0.0",
+      "icon": "bottom_navigation",
+      "category": "menu",
+      "subCategory": "bottom-tab-bar",
+      "tags": [
+        "menu",
+        "bottom-nav",
+        "tab-bar",
+        "bottom-sheet",
+        "mobile-first",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "0px",
+        "yuvarlak": "18px",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "cta_ad": {
+          "tr": "Randevu al",
+          "en": "Book a visit",
+          "ar": "احجز موعدًا"
+        },
+        "cta_url": "iletisim",
+        "tel": "+90 224 555 19 68",
+        "logoimg": "",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "logoH": "44px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)",
+        "maxpages": 7
+      },
+      "data": [],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "name": "ek bağlantı adı (dil sözlüğü)",
+          "url": "iç yol ya da dış adres (dış adres yeni sekmede)"
+        }
+      },
+      "id": "n95ce2",
+      "path": "ust-alt-cubuk",
+      "local": "header",
+      "index": 20
+    },
+    {
+      "name": "Açılış Kartvizit — masada dönen kartvizit, ön yüz portre, arka yüz iletişim",
+      "description": "Bir yanda üst etiket, h1, metin ve düğmeler; diğer yanda masada hafif eğik duran kartvizit (arkasında ikinci kart gölgesi): ön yüzde yuvarlak portre, ad/unvan (rozet_deger · rozet_metin) ve çizgi deseni; «çevir» düğmesiyle kart 3B döner, arka yüzde maddeler iletişim satırları olarak (ikon · metin · değer). JS yokken iki yüz alt alta görünür. acilis-kart-yigini kartları üst üste dizer, ekip-kartvizit ekip bölümüdür, iletisim-kartvizit-cevir iletişim bölümüdür; bu modül tek kişilik açılışı 85×55 oranlı çift yüzlü kartvizite çevirir — portre ön yüz, iletişim arka yüz, düğmeyle 3B çevirme ve görünmeyen yüz inert. Başlık h1, ilk görsel eager. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Başlık yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "contact_page",
+      "category": "hero",
+      "subCategory": "business-card",
+      "tags": [
+        "hero",
+        "business-card",
+        "flip",
+        "personal",
+        "3d",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Bursa Kapalıçarşı · 1968'den beri",
+          "en": "Bursa Grand Bazaar · since 1968",
+          "ar": "السوق المسقوف في بورصة · منذ 1968"
+        },
+        "baslik": {
+          "tr": "Üç kuşaktır aynı tezgâhta: tamir, ölçü ve özel tasarım",
+          "en": "Three generations at the same bench: repair, sizing and custom design",
+          "ar": "ثلاثة أجيال على الطاولة نفسها: تصليح ومقاسات وتصميم خاص"
+        },
+        "metin": {
+          "tr": "Sarraf Hüsnü Usta'da altın önünüzde tartılır; tamir, ölçü ayarı, özel tasarım ve altın alım-satım tek çatı altında. Demo site: firma, adresler ve ürünler kurgusaldır; görseller temsilîdir.",
+          "en": "At Sarraf Hüsnü Usta your gold is weighed in front of you; repair, resizing, custom design and gold trading under one roof. Demo site: the company, addresses and products are fictional; images are representative.",
+          "ar": "في Sarraf Hüsnü Usta يُوزن ذهبك أمامك؛ التصليح وتعديل المقاس والتصميم الخاص وتجارة الذهب تحت سقف واحد. موقع تجريبي: الشركة والعناوين والمنتجات افتراضية، والصور تمثيلية."
+        },
+        "img": "kuyumcu-atolye-el.webp",
+        "img2": "kuyumcu-magaza-ici.webp",
+        "video": "",
+        "poster": "",
+        "alt": {
+          "tr": "Ustanın elinde tamir edilen altın yüzük",
+          "en": "A gold ring being repaired in the master's hands",
+          "ar": "خاتم ذهبي يُصلَّح بين يدي الصائغ"
+        },
+        "cta_ad": {
+          "tr": "Hizmetlerimiz",
+          "en": "Our services",
+          "ar": "خدماتنا"
+        },
+        "cta_url": "hizmetler",
+        "cta2_ad": {
+          "tr": "Şubelerimiz",
+          "en": "Our branches",
+          "ar": "فروعنا"
+        },
+        "cta2_url": "subeler",
+        "rozet_ikon": "workspace_premium",
+        "rozet_deger": {
+          "tr": "Hüsnü Usta",
+          "en": "Master Husnu",
+          "ar": "المعلم حسني"
+        },
+        "rozet_metin": {
+          "tr": "Kurucu sarraf · 3. kuşak",
+          "en": "Founding goldsmith · 3rd generation",
+          "ar": "الصائغ المؤسس · الجيل الثالث"
+        },
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "cevir_ad": {
+          "tr": "Kartı çevir",
+          "en": "Flip the card",
+          "ar": "اقلب البطاقة"
+        },
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "ikon": "history",
+          "deger": "1968",
+          "metin": {
+            "tr": "Kapalıçarşı'da ilk dükkân",
+            "en": "First shop in the Grand Bazaar",
+            "ar": "أول دكان في السوق المسقوف"
+          }
+        },
+        {
+          "ikon": "storefront",
+          "deger": "3",
+          "metin": {
+            "tr": "şube ve atölye",
+            "en": "branches and workshop",
+            "ar": "فروع وورشة"
+          }
+        },
+        {
+          "ikon": "balance",
+          "deger": "0,01 g",
+          "metin": {
+            "tr": "hassas tartım",
+            "en": "precision weighing",
+            "ar": "وزن دقيق"
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data",
+        "alanlar": {
+          "ikon": "madde ikonu (Material Symbols)",
+          "deger": "sayı/değer (ör. 1.200+, dil sözlüğü olabilir)",
+          "metin": "madde metni (dil sözlüğü)",
+          "img": "madde görseli (mozaik yerleşimlerde)",
+          "url": "madde bağlantısı"
+        }
+      },
+      "id": "vh2hx4",
+      "path": "acilis-kartvizit",
+      "local": "body",
+      "index": 21
+    },
+    {
+      "name": "Hizmet Akordeon — açılır hizmet ayrıntıları",
+      "description": "Başlık kenarda sabit; hizmetler katlanır satırlar: ikon, ad ve fiyat görünür, açılınca açıklama, iki sütun kapsam maddeleri, görsel ve bağlantı. JS gerekmez. Çok hizmeti kısa bir ad listesine indirir (akordeon + kenar başlık); ayrıntı yalnız açılan hizmette. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "expand_circle_down",
+      "category": "hizmet",
+      "subCategory": "accordion",
+      "tags": [
+        "hizmet",
+        "accordion",
+        "details",
+        "sticky-header",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Hizmetler",
+          "en": "Services",
+          "ar": "الخدمات"
+        },
+        "baslik": {
+          "tr": "Takınız için dört kapı",
+          "en": "Four doors for your jewellery",
+          "ar": "أربعة أبواب لمجوهراتك"
+        },
+        "metin": {
+          "tr": "Tamir, ölçü, özel tasarım ve altın alım-satım. Her işte tartım fişi verilir.",
+          "en": "Repair, sizing, custom design and gold trading. Every job comes with a weighing slip.",
+          "ar": "التصليح والمقاسات والتصميم الخاص وتجارة الذهب. مع كل عمل إيصال وزن."
+        },
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)",
+        "linkMetin": {
+          "tr": "Ayrıntı",
+          "en": "Details",
+          "ar": "التفاصيل"
+        }
+      },
+      "data": [
+        {
+          "ikon": "build",
+          "baslik": {
+            "tr": "Takı tamiri ve lehim",
+            "en": "Jewellery repair & soldering",
+            "ar": "تصليح ولحام المجوهرات"
+          },
+          "metin": {
+            "tr": "Kopan zincir, açılan kilit, düşen taş: tamir önce tartılır, iş bitince yeniden tartılıp fişe yazılır.",
+            "en": "Broken chains, loose clasps, lost stones: the piece is weighed before repair, then reweighed and written on the slip.",
+            "ar": "سلسلة مقطوعة أو قفل مفتوح أو حجر ساقط: تُوزن القطعة قبل التصليح ثم يُعاد وزنها وتُكتب في الإيصال."
+          },
+          "maddeler": [
+            {
+              "tr": "Zincir ve kilit tamiri",
+              "en": "Chain and clasp repair",
+              "ar": "تصليح السلاسل والأقفال"
+            },
+            {
+              "tr": "Taş yuvası sıkma",
+              "en": "Stone setting tightening",
+              "ar": "تثبيت مكان الحجر"
+            },
+            {
+              "tr": "Lazer lehim",
+              "en": "Laser soldering",
+              "ar": "لحام بالليزر"
+            },
+            {
+              "tr": "Parlatma ve rodaj",
+              "en": "Polishing and rhodium plating",
+              "ar": "تلميع وطلاء بالروديوم"
+            }
+          ],
+          "img": "kuyumcu-atolye-el.webp",
+          "alt": {
+            "tr": "Tezgâhta tamir edilen altın yüzük",
+            "en": "A gold ring being repaired on the bench",
+            "ar": "خاتم ذهبي يُصلَّح على طاولة العمل"
+          },
+          "fiyat": {
+            "tr": "Tartım + işçilik fişi",
+            "en": "Weighing + labour slip",
+            "ar": "إيصال الوزن والمصنعية"
+          },
+          "url": "hizmetler"
+        },
+        {
+          "ikon": "straighten",
+          "baslik": {
+            "tr": "Yüzük ve bilezik ölçü ayarı",
+            "en": "Ring and bangle resizing",
+            "ar": "تعديل مقاس الخواتم والأساور"
+          },
+          "metin": {
+            "tr": "Ölçü halkasıyla parmak ölçünüzü alırız; yüzük büyütme/küçültme çoğunlukla aynı gün teslim.",
+            "en": "We take your finger size with a ring gauge; enlarging or reducing a ring is usually same-day.",
+            "ar": "نأخذ مقاس إصبعك بحلقات القياس؛ وتكبير الخاتم أو تصغيره يُسلَّم غالبًا في اليوم نفسه."
+          },
+          "maddeler": [
+            {
+              "tr": "Ölçü halkası ile ölçüm",
+              "en": "Measuring with a ring gauge",
+              "ar": "القياس بحلقات المقاس"
+            },
+            {
+              "tr": "Ek altın gram olarak yazılır",
+              "en": "Added gold is written in grams",
+              "ar": "يُكتب الذهب المضاف بالغرام"
+            },
+            {
+              "tr": "Bilezik çap ayarı",
+              "en": "Bangle diameter adjustment",
+              "ar": "تعديل قطر السوار"
+            }
+          ],
+          "img": "kuyumcu-yuzuk-olcusu.webp",
+          "alt": {
+            "tr": "Ölçü halkaları ve yüzük",
+            "en": "Ring gauges and a ring",
+            "ar": "حلقات قياس وخاتم"
+          },
+          "fiyat": {
+            "tr": "Aynı gün",
+            "en": "Same day",
+            "ar": "في اليوم نفسه"
+          },
+          "url": "hizmetler"
+        },
+        {
+          "ikon": "draw",
+          "baslik": {
+            "tr": "Özel tasarım: çizimden döküme",
+            "en": "Custom design: from sketch to casting",
+            "ar": "تصميم خاص: من الرسم إلى الصب"
+          },
+          "metin": {
+            "tr": "Eskizi birlikte çizer, mumda modelleriz; döküm ve taş mıhlama kendi atölyemizde yapılır.",
+            "en": "We sketch together and model in wax; casting and stone setting are done in our own workshop.",
+            "ar": "نرسم التصميم معًا ونصنع نموذجًا من الشمع؛ ويتم الصب وتركيب الأحجار في ورشتنا."
+          },
+          "maddeler": [
+            {
+              "tr": "Eskiz ve mum model",
+              "en": "Sketch and wax model",
+              "ar": "رسم ونموذج شمعي"
+            },
+            {
+              "tr": "Eski altından yeniden yapım",
+              "en": "Remaking from your old gold",
+              "ar": "إعادة الصنع من ذهبك القديم"
+            },
+            {
+              "tr": "İsim ve tarih kazıma",
+              "en": "Name and date engraving",
+              "ar": "نقش الاسم والتاريخ"
+            }
+          ],
+          "img": "kuyumcu-urun-yuzuk-3.webp",
+          "alt": {
+            "tr": "Özel tasarım burgu yüzük",
+            "en": "Custom twisted ring",
+            "ar": "خاتم مبروم بتصميم خاص"
+          },
+          "fiyat": {
+            "tr": "2–3 hafta",
+            "en": "2–3 weeks",
+            "ar": "2–3 أسابيع"
+          },
+          "url": "iletisim"
+        },
+        {
+          "ikon": "balance",
+          "baslik": {
+            "tr": "Altın alım-satım ve ayar ölçümü",
+            "en": "Gold buying/selling & assay",
+            "ar": "شراء وبيع الذهب وفحص العيار"
+          },
+          "metin": {
+            "tr": "Hurda ve ziynet altınınız önünüzde tartılır, ayar ölçümü yapılır; bedel o günün alış fiyatıyla yazılı verilir.",
+            "en": "Your scrap gold and coins are weighed in front of you and assayed; the price is given in writing at that day's buying rate.",
+            "ar": "يُوزن ذهبك المستعمل وليراتك أمامك ويُفحص العيار؛ ويُعطى السعر كتابيًا بسعر شراء ذلك اليوم."
+          },
+          "maddeler": [
+            {
+              "tr": "Önünüzde hassas terazi",
+              "en": "Precision scale in front of you",
+              "ar": "ميزان دقيق أمامك"
+            },
+            {
+              "tr": "Mihenk ve ayar ölçümü",
+              "en": "Touchstone and karat testing",
+              "ar": "اختبار المحك والعيار"
+            },
+            {
+              "tr": "Yazılı fiş, kimlikle işlem",
+              "en": "Written slip, ID required",
+              "ar": "إيصال مكتوب مع إبراز الهوية"
+            }
+          ],
+          "img": "kuyumcu-magaza-ici.webp",
+          "alt": {
+            "tr": "Mağaza tezgâhında terazi",
+            "en": "A scale on the shop counter",
+            "ar": "ميزان على طاولة المتجر"
+          },
+          "fiyat": {
+            "tr": "Günün alış fiyatı",
+            "en": "Day's buying rate",
+            "ar": "سعر شراء اليوم"
+          },
+          "url": "iletisim"
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "baslik": "hizmet adı — dil sözlüğü (zorunlu; eski `ad`)",
+          "metin": "kısa açıklama — dil sözlüğü (eski `ozet`)",
+          "maddeler": "kapsam maddeleri — dil sözlüğü dizisi",
+          "ikon": "Material Symbols adı",
+          "img": "görsel yolu",
+          "alt": "görsel alt metni — dil sözlüğü",
+          "fiyat": "fiyat / «…'den başlayan» — dil sözlüğü ya da düz metin",
+          "url": "detay sayfası bağlantısı",
+          "linkMetin": "bağlantı yazısı (yoksa desing `linkMetin` / eski `ctaLabel`, o da yoksa «Devamını oku»)"
+        }
+      },
+      "id": "gp3os8",
+      "path": "hizmet-akordeon",
+      "local": "body",
+      "index": 22
+    },
+    {
+      "name": "Zaman Bilet — koçanlı, delikli bilet kartlarında dönemler",
+      "description": "Her dönem bir bilet: gövdede kesik çerçeveli ikon, başlık ve metin; kesik çizgiyle ayrılan koçanda sıra numarası, dev yıl ve barkod. Koçan sınırında gerçek yarım daire oyuklar (mask), biletler zikzak kayar, her üçüncü koçan vurgu renginde; üzerine gelince koçan yırtılır gibi eğilir, görünür olunca biletler sırayla düşer. Mobilde koçan üstte yatay şerit olur. zaman-takvim-yaprak ve zaman-pano kâğıt nesne metaforlu ızgara kartlardır; zaman-bilet yatay iki bölmeli (gövde + koçan) bilet iskeletidir: mask ile oyulmuş delikler, kesik koçan çizgisi, barkod ve zikzak dizilim — yolculuk/konser/fuar girişi dili. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "confirmation_number",
+      "category": "timeline",
+      "subCategory": "tickets",
+      "tags": [
+        "timeline",
+        "tickets",
+        "stub",
+        "perforated",
+        "zigzag",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "1968'den beri",
+          "en": "Since 1968",
+          "ar": "منذ 1968"
+        },
+        "baslik": {
+          "tr": "Bir çarşı dükkânının üç kuşağı",
+          "en": "Three generations of a bazaar shop",
+          "ar": "ثلاثة أجيال من دكان في السوق"
+        },
+        "metin": {
+          "tr": "Kurgusal firma tarihçesi.",
+          "en": "A fictional company history.",
+          "ar": "تاريخ افتراضي للشركة."
+        },
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "etiket": "1968",
+          "ikon": "storefront",
+          "baslik": {
+            "tr": "Kapalıçarşı'da ilk tezgâh",
+            "en": "The first bench in the Grand Bazaar",
+            "ar": "أول طاولة في السوق المسقوف"
+          },
+          "metin": {
+            "tr": "Hüsnü Usta çıraklıktan sonra kendi sarraf tezgâhını açtı.",
+            "en": "After his apprenticeship, Master Husnu opened his own bullion bench.",
+            "ar": "بعد تدرّبه افتتح المعلم حسني طاولة الصاغة الخاصة به."
+          }
+        },
+        {
+          "etiket": "1984",
+          "ikon": "construction",
+          "baslik": {
+            "tr": "Atölye kuruldu",
+            "en": "The workshop opens",
+            "ar": "تأسيس الورشة"
+          },
+          "metin": {
+            "tr": "Tamir ve döküm işi dükkândan ayrı bir atölyeye taşındı.",
+            "en": "Repair and casting moved to a separate workshop.",
+            "ar": "انتقل التصليح والصب إلى ورشة مستقلة."
+          }
+        },
+        {
+          "etiket": "2003",
+          "ikon": "family_restroom",
+          "baslik": {
+            "tr": "İkinci kuşak",
+            "en": "The second generation",
+            "ar": "الجيل الثاني"
+          },
+          "metin": {
+            "tr": "Özel tasarım ve mum model bölümü açıldı.",
+            "en": "A custom design and wax modelling section opened.",
+            "ar": "افتُتح قسم التصميم الخاص والنماذج الشمعية."
+          }
+        },
+        {
+          "etiket": "2015",
+          "ikon": "add_business",
+          "baslik": {
+            "tr": "Nilüfer şubesi",
+            "en": "Nilufer branch",
+            "ar": "فرع نيلوفر"
+          },
+          "metin": {
+            "tr": "Kentin batısındaki müşteriler için ikinci şube.",
+            "en": "A second branch for customers in the west of the city.",
+            "ar": "فرع ثانٍ لزبائن غرب المدينة."
+          }
+        },
+        {
+          "etiket": "2026",
+          "ikon": "verified",
+          "baslik": {
+            "tr": "Üçüncü kuşak",
+            "en": "The third generation",
+            "ar": "الجيل الثالث"
+          },
+          "metin": {
+            "tr": "Lazer lehim ve ayar ölçüm cihazı tezgâha girdi.",
+            "en": "Laser soldering and an assay device joined the bench.",
+            "ar": "دخل اللحام بالليزر وجهاز فحص العيار إلى الطاولة."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "etiket": "yıl / tarih / dönem (dil sözlüğü ya da düz metin)",
+          "baslik": "dil sözlüğü (zorunlu)",
+          "metin": "dil sözlüğü",
+          "ikon": "Material Symbols adı",
+          "img": "görsel yolu (destekleyen yerleşimde)",
+          "url": "iç/dış bağlantı"
+        }
+      },
+      "id": "gb12a6",
+      "path": "zaman-bilet",
+      "local": "body",
+      "index": 23
+    },
+    {
+      "name": "Kuyum Koleksiyon Vitrini",
+      "description": "Kuyumcu koleksiyon vitrini: ürün kartında görsel, ad, koleksiyon/kategori, ayar, gram, taş bilgisi ve işçilik notu ayrı satırlarda (dl) verilir; fiyat GÖSTERİLMEZ — «Fiyat için danışın» bağlantısı (altın fiyatı anlık değiştiği için). Kategori çipleri (aria-pressed) ile istemci süzgeci; JS kapalıyken tüm kartlar görünür. Görsel yoksa simge yer tutucu. Veri desing.cats[] + data.items[{name,cat,ayar,gram,tas,iscilik,img,url}].",
+      "version": "1.0.0",
+      "icon": "diamond",
+      "category": "page-list",
+      "tags": [
+        "kuyumcu",
+        "koleksiyon",
+        "mücevher",
+        "ayar",
+        "gram",
+        "vitrin"
+      ],
+      "desing": {
+        "max": "1240px",
+        "ctaUrl": "iletisim",
+        "title": {
+          "tr": "Koleksiyonlar",
+          "en": "Collections",
+          "ar": "المجموعات"
+        },
+        "description": {
+          "tr": "Her parçanın ayarı, gramı ve işçiliği kartında yazılıdır. Fiyat gösterilmez: altın fiyatı gün içinde değişir; kesin bedel mağazada tartım sonrası yazılı fişle verilir.",
+          "en": "Each piece lists its karat, weight and labour. No prices shown: the gold rate changes during the day; the exact price is given on a written slip after weighing in store.",
+          "ar": "تُذكر في بطاقة كل قطعة العيار والوزن والمصنعية. لا تُعرض الأسعار: سعر الذهب يتغير خلال اليوم، ويُعطى السعر النهائي بإيصال مكتوب بعد الوزن في المتجر."
+        },
+        "filterLabel": {
+          "tr": "Kategoriye göre süz",
+          "en": "Filter by category",
+          "ar": "التصفية حسب الفئة"
+        },
+        "allLabel": {
+          "tr": "Tümü",
+          "en": "All",
+          "ar": "الكل"
+        },
+        "ayarLabel": {
+          "tr": "Ayar",
+          "en": "Karat",
+          "ar": "العيار"
+        },
+        "gramLabel": {
+          "tr": "Gram",
+          "en": "Weight",
+          "ar": "الوزن"
+        },
+        "tasLabel": {
+          "tr": "Taş",
+          "en": "Stone",
+          "ar": "الحجر"
+        },
+        "iscilikLabel": {
+          "tr": "İşçilik",
+          "en": "Workmanship",
+          "ar": "المصنعية"
+        },
+        "ayarFmt": {
+          "tr": "{n} ayar",
+          "en": "{n}K",
+          "ar": "عيار {n}"
+        },
+        "gramFmt": {
+          "tr": "{n} gr",
+          "en": "{n} g",
+          "ar": "{n} غ"
+        },
+        "ctaText": {
+          "tr": "Fiyat için danışın",
+          "en": "Ask for price",
+          "ar": "استفسر عن السعر"
+        },
+        "detailText": {
+          "tr": "Ürünü incele",
+          "en": "View piece",
+          "ar": "عرض القطعة"
+        },
+        "countFmt": {
+          "tr": "{n} ürün",
+          "en": "{n} pieces",
+          "ar": "عدد القطع: {n}"
+        },
+        "emptyText": {
+          "tr": "Bu kategoride ürün yok.",
+          "en": "No pieces in this category.",
+          "ar": "لا توجد قطع في هذه الفئة."
+        },
+        "sampleNote": {
+          "tr": "Demo site: firma, adresler ve ürünler kurgusaldır; görseller temsilîdir.",
+          "en": "Demo site: the company, addresses and products are fictional; images are representative.",
+          "ar": "موقع تجريبي: الشركة والعناوين والمنتجات افتراضية، والصور تمثيلية."
+        },
+        "cats": [
+          {
+            "key": "bilezik",
+            "name": {
+              "tr": "Bilezik",
+              "en": "Bangles",
+              "ar": "الأساور"
+            }
+          },
+          {
+            "key": "kolye",
+            "name": {
+              "tr": "Kolye",
+              "en": "Necklaces",
+              "ar": "القلائد"
+            }
+          },
+          {
+            "key": "set",
+            "name": {
+              "tr": "Takı seti",
+              "en": "Jewellery sets",
+              "ar": "أطقم المجوهرات"
+            }
+          },
+          {
+            "key": "ziynet-altini",
+            "name": {
+              "tr": "Ziynet altını",
+              "en": "Gold coins",
+              "ar": "الليرات الذهبية"
+            }
+          },
+          {
+            "key": "yuzuk",
+            "name": {
+              "tr": "Yüzük",
+              "en": "Rings",
+              "ar": "الخواتم"
+            }
+          }
+        ]
+      },
+      "data": {
+        "ornek": false,
+        "items": [
+          {
+            "name": {
+              "tr": "22 Ayar Burma Bilezik",
+              "en": "22K Twisted Bangle",
+              "ar": "سوار ذهب مبروم عيار 22"
+            },
+            "cat": "bilezik",
+            "ayar": "22",
+            "gram": 15,
+            "tas": "",
+            "iscilik": {
+              "tr": "İşçilik 25 milyem",
+              "en": "Labour 25 per mille",
+              "ar": "المصنعية 25 بالألف"
+            },
+            "img": "kuyumcu-urun-bilezik-1.webp",
+            "url": ""
+          },
+          {
+            "name": {
+              "tr": "22 Ayar Hasır Bilezik",
+              "en": "22K Woven Bangle",
+              "ar": "سوار ذهب مجدول عيار 22"
+            },
+            "cat": "bilezik",
+            "ayar": "22",
+            "gram": 20,
+            "tas": "",
+            "iscilik": {
+              "tr": "İşçilik 40 milyem",
+              "en": "Labour 40 per mille",
+              "ar": "المصنعية 40 بالألف"
+            },
+            "img": "kuyumcu-urun-bilezik-2.webp",
+            "url": ""
+          },
+          {
+            "name": {
+              "tr": "22 Ayar Madalyon Kolye",
+              "en": "22K Medallion Necklace",
+              "ar": "قلادة ميدالية عيار 22"
+            },
+            "cat": "kolye",
+            "ayar": "22",
+            "gram": 6.8,
+            "tas": "",
+            "iscilik": {
+              "tr": "İşçilik 60 milyem",
+              "en": "Labour 60 per mille",
+              "ar": "المصنعية 60 بالألف"
+            },
+            "img": "kuyumcu-urun-kolye-2.webp",
+            "url": ""
+          },
+          {
+            "name": {
+              "tr": "22 Ayar Gelin Seti (Kolye + Küpe + Bileklik)",
+              "en": "22K Bridal Set (Necklace + Earrings + Bracelet)",
+              "ar": "طقم عروس عيار 22 (قلادة + أقراط + سوار)"
+            },
+            "cat": "set",
+            "ayar": "22",
+            "gram": 24,
+            "tas": "",
+            "iscilik": {
+              "tr": "İşçilik 80 milyem",
+              "en": "Labour 80 per mille",
+              "ar": "المصنعية 80 بالألف"
+            },
+            "img": "kuyumcu-urun-kolye-1.webp",
+            "url": ""
+          },
+          {
+            "name": {
+              "tr": "Reşat Altın",
+              "en": "Resat Gold Coin",
+              "ar": "ليرة رشاد الذهبية"
+            },
+            "cat": "ziynet-altini",
+            "ayar": "22",
+            "gram": 7.216,
+            "tas": "",
+            "iscilik": {
+              "tr": "İşçilik 60 milyem",
+              "en": "Labour 60 per mille",
+              "ar": "المصنعية 60 بالألف"
+            },
+            "img": "kuyumcu-urun-kolye-2.webp",
+            "url": ""
+          },
+          {
+            "name": {
+              "tr": "14 Ayar Burgu Yüzük",
+              "en": "14K Twisted Ring",
+              "ar": "خاتم مبروم عيار 14"
+            },
+            "cat": "yuzuk",
+            "ayar": "14",
+            "gram": 2.8,
+            "tas": "",
+            "iscilik": {
+              "tr": "İşçilik 110 milyem",
+              "en": "Labour 110 per mille",
+              "ar": "المصنعية 110 بالألف"
+            },
+            "img": "kuyumcu-urun-yuzuk-3.webp",
+            "url": ""
+          }
+        ]
+      },
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing.cats + data.items"
+      },
+      "id": "cp3qqn",
+      "path": "koleksiyon-vitrin",
+      "local": "body",
+      "index": 24
+    },
+    {
+      "name": "Değer Mühür Halka — çevresinde yazı dönen tırtıklı garanti mühürleri",
+      "description": "Her değer tırtıklı kenarlı bir sertifika/garanti mühürü: çevresinde değer adı yay boyunca (SVG textPath) yavaşça döner, merkezde ikon çekirdeği, altında kurdele (etiket ya da sıra no), başlık ve açıklama. Üzerine gelince mühür eğilir, yazı hızlanır. deger-ikon-dev ve hizmet-ikon-madalyon düz daire + kesik halkadır; bu modülde halka bir yazı yoludur (değer adı mühürün çevresinde akar), kenar tırtıklı mühür ve altında kesik uçlu kurdele vardır. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "workspace_premium",
+      "category": "values",
+      "subCategory": "seal",
+      "tags": [
+        "values",
+        "seal",
+        "badge",
+        "text-path",
+        "certificate",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Sözümüz",
+          "en": "Our word",
+          "ar": "وعدنا"
+        },
+        "baslik": {
+          "tr": "Tezgâhın dört mührü",
+          "en": "The four seals of the bench",
+          "ar": "أختام الطاولة الأربعة"
+        },
+        "metin": {
+          "tr": "Demo site: firma, adresler ve ürünler kurgusaldır; görseller temsilîdir.",
+          "en": "Demo site: the company, addresses and products are fictional; images are representative.",
+          "ar": "موقع تجريبي: الشركة والعناوين والمنتجات افتراضية، والصور تمثيلية."
+        },
+        "bg": "var(--mx-site-text, #111318)",
+        "text": "var(--mx-site-bg, #ffffff)",
+        "muted": "color-mix(in srgb, var(--mx-site-bg, #ffffff) 78%, var(--mx-site-text, #111318))",
+        "kartBg": "color-mix(in srgb, var(--mx-site-bg, #ffffff) 7%, transparent)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-bg, #ffffff) 18%, transparent)",
+        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 45%, var(--mx-site-bg, #ffffff))",
+        "accentText": "var(--mx-site-text, #111318)",
+        "vurguBg": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "vurguText": "var(--mx-site-text, #111318)",
+        "bgcolor": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-bg, #ffffff)"
+      },
+      "data": [
+        {
+          "ikon": "balance",
+          "etiket": {
+            "tr": "Tartı",
+            "en": "Scale",
+            "ar": "الميزان"
+          },
+          "baslik": {
+            "tr": "Önünüzde tartım",
+            "en": "Weighed in front of you",
+            "ar": "الوزن أمامك"
+          },
+          "metin": {
+            "tr": "Alımda, satımda ve tamirde terazi müşteri tarafına döner.",
+            "en": "When buying, selling or repairing, the scale faces the customer.",
+            "ar": "في الشراء والبيع والتصليح يتجه الميزان نحو الزبون."
+          }
+        },
+        {
+          "ikon": "verified",
+          "etiket": {
+            "tr": "Damga",
+            "en": "Hallmark",
+            "ar": "الدمغة"
+          },
+          "baslik": {
+            "tr": "Ayar damgası",
+            "en": "Karat hallmark",
+            "ar": "دمغة العيار"
+          },
+          "metin": {
+            "tr": "Her parçada ayar (milyem) damgası bulunur.",
+            "en": "Every piece carries a karat (fineness) hallmark.",
+            "ar": "تحمل كل قطعة دمغة العيار."
+          }
+        },
+        {
+          "ikon": "receipt_long",
+          "etiket": {
+            "tr": "Fiş",
+            "en": "Slip",
+            "ar": "الإيصال"
+          },
+          "baslik": {
+            "tr": "Yazılı fiş",
+            "en": "Written slip",
+            "ar": "إيصال مكتوب"
+          },
+          "metin": {
+            "tr": "Gram, ayar ve işçilik ayrı satırlarda yazılır.",
+            "en": "Weight, karat and labour are written on separate lines.",
+            "ar": "يُكتب الوزن والعيار والمصنعية في أسطر منفصلة."
+          }
+        },
+        {
+          "ikon": "handyman",
+          "etiket": {
+            "tr": "Bakım",
+            "en": "Care",
+            "ar": "العناية"
+          },
+          "baslik": {
+            "tr": "Ömür boyu bakım",
+            "en": "Lifetime care",
+            "ar": "عناية مدى الحياة"
+          },
+          "metin": {
+            "tr": "Bizden aldığınız takının temizliği ücretsizdir.",
+            "en": "Cleaning of jewellery bought from us is free.",
+            "ar": "تنظيف المجوهرات المشتراة منا مجاني."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "ikon": "Material Symbols adı",
+          "baslik": "dil sözlüğü (zorunlu)",
+          "metin": "dil sözlüğü",
+          "etiket": "dil sözlüğü (küçük üst etiket)",
+          "img": "görsel yolu (destekleyen yerleşimde)",
+          "url": "iç/dış bağlantı (kartın tamamı tıklanır)"
+        }
+      },
+      "id": "kf5gsn",
+      "path": "deger-muhur-halka",
+      "local": "body",
+      "index": 25
+    },
+    {
+      "name": "Galeri Büyüteç — dikey raf + yakın çekim büyüteçli sahne",
+      "description": "Bir yanda dikey küçük resim rafı, ortada kare sahne görseli, yanında kategori + ad + açıklama paneli. Fareyle görselin üzerine gelince imlecin olduğu noktaya yakınlaşır (desing.olcek kat), dokunuşta/Enter ile büyüteç açılır, sürükleme ve ok tuşlarıyla görsel içinde gezilir, Esc kapatır. JS yokken görseller iki sütunda, üzerine gelince ortadan yakınlaşır. En çok 10 görsel. galeri-slayt tek büyük görsel + yatay küçük resim şeridi (secim) sunar, yakınlaştırma yoktur; galeri-buyut görseli yalnız tam ekran açar. Bu modül ürün detayına odaklanır: imleç izleyen yakın çekim (transform-origin), dokunmatik/klavye ile kaydırılan büyüteç ve dikey raf — taş, işçilik, doku göstermek için. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "loupe",
+      "category": "galeri",
+      "subCategory": "zoom-loupe",
+      "tags": [
+        "galeri",
+        "zoom",
+        "loupe",
+        "product-detail",
+        "thumbnails",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Atölye",
+          "en": "Workshop",
+          "ar": "الورشة"
+        },
+        "baslik": {
+          "tr": "Tezgâhtan yakın çekim",
+          "en": "Close-ups from the bench",
+          "ar": "لقطات قريبة من الطاولة"
+        },
+        "metin": {
+          "tr": "Görselin üzerine gelin, büyüteçle bakın. Görseller temsilîdir.",
+          "en": "Hover over an image to look through the loupe. Images are representative.",
+          "ar": "مرّر المؤشر فوق الصورة لتنظر بالعدسة المكبرة. الصور تمثيلية."
+        },
+        "tumu": {
+          "tr": "Tümü",
+          "en": "All",
+          "ar": "الكل"
+        },
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "olcek": "2.4",
+        "lupAd": {
+          "tr": "Büyüteç",
+          "en": "Loupe",
+          "ar": "العدسة المكبرة"
+        },
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)",
+        "cats": [
+          {
+            "id": "atolye",
+            "name": {
+              "tr": "Atölye",
+              "en": "Workshop",
+              "ar": "الورشة"
+            }
+          },
+          {
+            "id": "urun",
+            "name": {
+              "tr": "Ürün",
+              "en": "Product",
+              "ar": "المنتج"
+            }
+          },
+          {
+            "id": "magaza",
+            "name": {
+              "tr": "Mağaza",
+              "en": "Shop",
+              "ar": "المتجر"
+            }
+          }
+        ]
+      },
+      "data": [
+        {
+          "alt": {
+            "tr": "Taş yuvası ayarı",
+            "en": "Setting a stone",
+            "ar": "ضبط مكان الحجر"
+          },
+          "w": 900,
+          "h": 900,
+          "img": "kuyumcu-atolye-el.webp",
+          "kat": "atolye",
+          "baslik": {
+            "tr": "Taş yuvası ayarı",
+            "en": "Setting a stone",
+            "ar": "ضبط مكان الحجر"
+          },
+          "metin": {
+            "tr": "Cımbız, büyüteç ve sabır.",
+            "en": "Tweezers, a loupe and patience.",
+            "ar": "ملقط وعدسة مكبرة وصبر."
+          }
+        },
+        {
+          "alt": {
+            "tr": "Ölçü halkaları",
+            "en": "Ring gauges",
+            "ar": "حلقات القياس"
+          },
+          "w": 900,
+          "h": 900,
+          "img": "kuyumcu-yuzuk-olcusu.webp",
+          "kat": "atolye",
+          "baslik": {
+            "tr": "Ölçü halkaları",
+            "en": "Ring gauges",
+            "ar": "حلقات القياس"
+          },
+          "metin": {
+            "tr": "Her yüzük önce ölçüyle başlar.",
+            "en": "Every ring starts with a measurement.",
+            "ar": "كل خاتم يبدأ بالقياس."
+          }
+        },
+        {
+          "alt": {
+            "tr": "Burma bilezik",
+            "en": "Twisted bangle",
+            "ar": "سوار مبروم"
+          },
+          "w": 900,
+          "h": 900,
+          "img": "kuyumcu-urun-bilezik-1.webp",
+          "kat": "urun",
+          "baslik": {
+            "tr": "Burma bilezik",
+            "en": "Twisted bangle",
+            "ar": "سوار مبروم"
+          },
+          "metin": {
+            "tr": "22 ayar, el cilası.",
+            "en": "22K, hand polished.",
+            "ar": "عيار 22، تلميع يدوي."
+          }
+        },
+        {
+          "alt": {
+            "tr": "Madalyon kolye",
+            "en": "Medallion necklace",
+            "ar": "قلادة ميدالية"
+          },
+          "w": 900,
+          "h": 900,
+          "img": "kuyumcu-urun-kolye-2.webp",
+          "kat": "urun",
+          "baslik": {
+            "tr": "Madalyon kolye",
+            "en": "Medallion necklace",
+            "ar": "قلادة ميدالية"
+          },
+          "metin": {
+            "tr": "22 ayar, kalıp döküm.",
+            "en": "22K, mould cast.",
+            "ar": "عيار 22، صب بالقالب."
+          }
+        },
+        {
+          "alt": {
+            "tr": "Kapalıçarşı dükkânı",
+            "en": "The Grand Bazaar shop",
+            "ar": "دكان السوق المسقوف"
+          },
+          "w": 900,
+          "h": 900,
+          "img": "kuyumcu-magaza-ici.webp",
+          "kat": "magaza",
+          "baslik": {
+            "tr": "Kapalıçarşı dükkânı",
+            "en": "The Grand Bazaar shop",
+            "ar": "دكان السوق المسقوف"
+          },
+          "metin": {
+            "tr": "1968'den beri aynı köşe.",
+            "en": "The same corner since 1968.",
+            "ar": "الزاوية نفسها منذ 1968."
+          }
+        },
+        {
+          "alt": {
+            "tr": "Küpe",
+            "en": "Earrings",
+            "ar": "أقراط"
+          },
+          "w": 900,
+          "h": 900,
+          "img": "kuyumcu-urun-kupe.webp",
+          "kat": "urun",
+          "baslik": {
+            "tr": "Küpe",
+            "en": "Earrings",
+            "ar": "أقراط"
+          },
+          "metin": {
+            "tr": "14 ayar, kalıcı kilit.",
+            "en": "14K, secure clasp.",
+            "ar": "عيار 14، قفل ثابت."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "img": "görsel yolu (boşsa yer tutucu)",
+          "baslik": "dil sözlüğü (resim adı)",
+          "alt": "dil sözlüğü (boşsa başlık)",
+          "metin": "dil sözlüğü (kısa açıklama)",
+          "kat": "kategori kimliği (desing.cats id'si)",
+          "url": "iç/dış bağlantı",
+          "w": "görsel genişliği (px, oran için)",
+          "h": "görsel yüksekliği (px)",
+          "kucuk": "küçük görsel (varsa ızgarada bu)"
+        }
+      },
+      "id": "1x8oh8",
+      "path": "galeri-buyutec",
+      "local": "body",
+      "index": 26
+    },
+    {
+      "name": "İletişim Şube Sekme — dosya klasörü sekmeleriyle şube adresleri, ortak kanallar altta",
+      "description": "Başlığın altında klasör sırtı gibi sekmeler: her adres satırı (desing adres + data satırlarındaki konum ikonlu adresler; baslik = şube adı) bir sekme. Seçili sekmenin panelinde kroki deseni üstüne düşen iğne, şube adı, iri adres ve yol tarifi bağlantısı. Tek adres varsa sekme şeridi basılmaz, tek panel kalır. Telefon · WhatsApp · e-posta · saat bütün şubelerin ortak kanalı olarak altta kart sırası. JS yoksa tüm şube panelleri alt alta. sube-harita-liste şube listesini harita + konuma göre sıralamayla kurar (koordinatlı, ayrı şema); bu modül YALNIZ kanal şemasından (konum ikonlu data satırı = şube) KLASÖR SEKMESİ: ortak sekme istemcisi (role=tab, ok tuşları), seçili sekmenin panelle birleştiği dosya sırtı (margin-block-end:-1px), panel başına kroki + düşen iğne animasyonu. Kanallar desing'den (adres · telefon · WhatsApp · e-posta · saat) + data satırları; etiketler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Kanal yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "folder_open",
+      "category": "contact",
+      "subCategory": "branch-tabs",
+      "tags": [
+        "contact",
+        "branches",
+        "tabs",
+        "folder",
+        "multi-address",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Şubeler",
+          "en": "Branches",
+          "ar": "الفروع"
+        },
+        "baslik": {
+          "tr": "Üç adres, tek usta",
+          "en": "Three addresses, one master",
+          "ar": "ثلاثة عناوين ومعلم واحد"
+        },
+        "metin": {
+          "tr": "Merkez, Nilüfer şubesi ve atölye. Tamir işleri her şubeden teslim alınır. Adresler kurgusaldır.",
+          "en": "Main shop, Nilufer branch and the workshop. Repairs are accepted at every branch. Addresses are fictional.",
+          "ar": "المتجر الرئيسي وفرع نيلوفر والورشة. تُستلم أعمال التصليح في كل فرع. العناوين افتراضية."
+        },
+        "adres": "",
+        "telefon": "+90 224 555 19 68",
+        "eposta": "bilgi@husnuusta.example",
+        "whatsapp": "+90 224 555 19 68",
+        "saat": {
+          "tr": "Pzt–Cmt 09:30 – 19:00 · Pazar kapalı",
+          "en": "Mon–Sat 09:30 – 19:00 · closed Sunday",
+          "ar": "الاثنين–السبت 09:30 – 19:00 · الأحد مغلق"
+        },
+        "haritaUrl": "",
+        "haritaGomme": "",
+        "waMesaj": {
+          "tr": "Merhaba, şube ve randevu bilgisi almak istiyorum.",
+          "en": "Hello, I would like branch and appointment information.",
+          "ar": "مرحبًا، أودّ معرفة معلومات الفروع والمواعيد."
+        },
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "ikon": "location_on",
+          "baslik": {
+            "tr": "Kapalıçarşı Merkez",
+            "en": "Grand Bazaar Main",
+            "ar": "الفرع الرئيسي في السوق المسقوف"
+          },
+          "deger": {
+            "tr": "Kuyumcular Sokağı No: 7, Osmangazi / Bursa",
+            "en": "7 Jewellers' Street, Osmangazi / Bursa",
+            "ar": "شارع الصاغة رقم 7، عثمان غازي / بورصة"
+          }
+        },
+        {
+          "ikon": "location_on",
+          "baslik": {
+            "tr": "Nilüfer şubesi",
+            "en": "Nilufer branch",
+            "ar": "فرع نيلوفر"
+          },
+          "deger": {
+            "tr": "Fatih Sultan Mehmet Bulvarı No: 112, Nilüfer / Bursa",
+            "en": "112 Fatih Sultan Mehmet Blvd, Nilufer / Bursa",
+            "ar": "جادة فاتح سلطان محمد رقم 112، نيلوفر / بورصة"
+          }
+        },
+        {
+          "ikon": "location_on",
+          "baslik": {
+            "tr": "Atölye (tamir ve döküm)",
+            "en": "Workshop (repair & casting)",
+            "ar": "الورشة (تصليح وصب)"
+          },
+          "deger": {
+            "tr": "Kuyumcukent Blok C No: 4, Yıldırım / Bursa",
+            "en": "Block C No 4, Kuyumcukent, Yildirim / Bursa",
+            "ar": "مجمع الصاغة بلوك C رقم 4، يلدرم / بورصة"
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "ikon": "Material Symbols adı (kanal türü ikondan da anlaşılır: mail · call · location_on · schedule)",
+          "deger": "dil sözlüğü (görünen değer, zorunlu; eski `text`)",
+          "url": "bağlantı (boşsa e-posta/telefon/haritadan türetilir)",
+          "baslik": "dil sözlüğü (kanal etiketi)"
+        }
+      },
+      "id": "t0rado",
+      "path": "iletisim-sube-sekme",
+      "local": "body",
+      "index": 27
+    },
+    {
+      "name": "İletişim Mektup Form — antetli kâğıt: başlıkta kanallar, gövdede mektup, imza satırında ad",
+      "description": "Antetli bir mektup kâğıdı: üst şeritte monogram + marka ve sağa (satır sonuna) yaslı kanal satırları, çift çizgili antet altı; gövdede üst etiket, başlık, metin ve mektup gibi kurulmuş form: künye satırlarında e-posta · telefon · konu, çizgili mektup gövdesi (mesaj), satır sonunda el yazısı imza satırı (ad), dipnotta onay ve mühür biçimli gönder düğmesi. iletisim-zarf zarfın içine standart form koyar, iletisim-kartpostal formsuz kartpostaldır; bu modül RESMÎ MEKTUP: antet (border-block double), etiket|girdi künye ızgarası, satır ızgaralı gövde ve ad alanının imza satırına dönüşmesi (italik, satır sonuna yaslı) — dilekçe/yazışma dili. Kanallar desing'den (adres · telefon · WhatsApp · e-posta · saat) + data satırları; etiketler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Kanal yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "history_edu",
+      "category": "contact",
+      "subCategory": "letter-form",
+      "tags": [
+        "contact",
+        "form",
+        "letter",
+        "letterhead",
+        "formal",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "İletişim",
+          "en": "Contact",
+          "ar": "اتصل بنا"
+        },
+        "baslik": {
+          "tr": "Ustaya bir not bırakın",
+          "en": "Leave a note for the master",
+          "ar": "اترك رسالة للمعلم"
+        },
+        "metin": {
+          "tr": "Tamir, ölçü, özel tasarım ya da altın bozdurma için yazın; aynı gün dönüş yaparız. Form demodur, e-posta istemciniz açılır, veri saklanmaz.",
+          "en": "Write to us about repair, sizing, custom design or selling gold; we reply the same day. The form is a demo: it opens your e-mail client and stores no data.",
+          "ar": "اكتب لنا بشأن التصليح أو المقاس أو التصميم الخاص أو بيع الذهب؛ نرد في اليوم نفسه. النموذج تجريبي يفتح برنامج البريد ولا يحفظ أي بيانات."
+        },
+        "adres": {
+          "tr": "Kapalıçarşı, Kuyumcular Sokağı No: 7, Osmangazi / Bursa (kurgusal adres)",
+          "en": "7 Jewellers' Street, Grand Bazaar, Osmangazi / Bursa (fictional address)",
+          "ar": "سوق الصاغة رقم 7، السوق المسقوف، عثمان غازي / بورصة (عنوان افتراضي)"
+        },
+        "telefon": "+90 224 555 19 68",
+        "eposta": "bilgi@husnuusta.example",
+        "whatsapp": "+90 224 555 19 68",
+        "saat": {
+          "tr": "Pzt–Cmt 09:30 – 19:00 · Pazar kapalı",
+          "en": "Mon–Sat 09:30 – 19:00 · closed Sunday",
+          "ar": "الاثنين–السبت 09:30 – 19:00 · الأحد مغلق"
+        },
+        "haritaUrl": "",
+        "haritaGomme": "",
+        "waMesaj": {
+          "tr": "Merhaba, bir takı için bilgi almak istiyorum.",
+          "en": "Hello, I would like information about a piece of jewellery.",
+          "ar": "مرحبًا، أودّ الاستفسار عن قطعة مجوهرات."
+        },
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "ikon": "Material Symbols adı (kanal türü ikondan da anlaşılır: mail · call · location_on · schedule)",
+          "deger": "dil sözlüğü (görünen değer, zorunlu; eski `text`)",
+          "url": "bağlantı (boşsa e-posta/telefon/haritadan türetilir)",
+          "baslik": "dil sözlüğü (kanal etiketi)"
+        }
+      },
+      "id": "nwu55w",
+      "path": "iletisim-mektup-form",
+      "local": "body",
+      "index": 28
+    },
+    {
+      "name": "Alt Kitap Sırtı — rafta duran, dikey sırt yazılı bilgi kitapları",
+      "description": "Bilgi grupları rafa dizilmiş kitaplar: her kitabın başında renkli, dikey yazılı sırtı (sayfalar · bağlantılar · iletişim · saatler), yanında açık sayfası; kitaplar farklı boylarda, kalın raf çizgisinin üstünde durur ve hover'da raftan çekilir gibi yükselir. Üstte logo, tanıtım, sosyal, düğme; altta telif, yasal, dil, başa dön. Tek dikey site adı yerine her grup kendi dikey sırtını taşır; dört renkli sırt tonu, değişen kitap boyu ve raf gölgesi bir kütüphane rafı kurar — yazar, yayın, eğitim ve kamu bilgi siteleri için; telefonda da sırtlar dikey kalır. Sayfalar site sayfalarından, iletişim desing → site ayarı, sosyal wmSocialBar, dil seçici {{langbar}}. Metinler dil sözlüğü / lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
+      "version": "1.0.0",
+      "icon": "menu_book",
+      "category": "footer",
+      "subCategory": "book-spines",
+      "tags": [
+        "footer",
+        "books",
+        "shelf",
+        "vertical-type",
+        "editorial",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(48px, 6vw, 80px)",
+        "yuvarlak": "18px",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "hakkinda": {
+          "tr": "Sarraf Hüsnü Usta: 1968'den beri Bursa Kapalıçarşı'da tamir, ölçü, özel tasarım ve altın alım-satım. Demo site: firma, adresler ve ürünler kurgusaldır; görseller temsilîdir.",
+          "en": "Sarraf Hüsnü Usta: repair, sizing, custom design and gold trading in the Bursa Grand Bazaar since 1968. Demo site: the company, addresses and products are fictional; images are representative.",
+          "ar": "Sarraf Hüsnü Usta: تصليح ومقاسات وتصميم خاص وتجارة ذهب في السوق المسقوف ببورصة منذ 1968. موقع تجريبي: الشركة والعناوين والمنتجات افتراضية، والصور تمثيلية."
+        },
+        "tel": "+90 224 555 19 68",
+        "eposta": "bilgi@husnuusta.example",
+        "adres": {
+          "tr": "Kapalıçarşı, Kuyumcular Sokağı No: 7, Osmangazi / Bursa (kurgusal adres)",
+          "en": "7 Jewellers' Street, Grand Bazaar, Osmangazi / Bursa (fictional address)",
+          "ar": "سوق الصاغة رقم 7، السوق المسقوف، عثمان غازي / بورصة (عنوان افتراضي)"
+        },
+        "cta_ad": {
+          "tr": "Randevu al",
+          "en": "Book a visit",
+          "ar": "احجز موعدًا"
+        },
+        "cta_url": "iletisim",
+        "rightsText": "",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "logoH": "48px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)",
+        "services": [
+          {
+            "name": {
+              "tr": "Koleksiyonlar",
+              "en": "Collections",
+              "ar": "المجموعات"
+            },
+            "href": "koleksiyonlar"
+          },
+          {
+            "name": {
+              "tr": "Hizmetler",
+              "en": "Services",
+              "ar": "خدماتنا"
+            },
+            "href": "hizmetler"
+          },
+          {
+            "name": {
+              "tr": "Atölye",
+              "en": "Workshop",
+              "ar": "الورشة"
+            },
+            "href": "atolye"
+          },
+          {
+            "name": {
+              "tr": "Şubeler",
+              "en": "Branches",
+              "ar": "الفروع"
+            },
+            "href": "subeler"
+          }
+        ],
+        "hours": [
+          {
+            "days": {
+              "tr": "Pazartesi – Cumartesi",
+              "en": "Monday – Saturday",
+              "ar": "الاثنين – السبت"
+            },
+            "time": "09:30 – 19:00"
+          },
+          {
+            "days": {
+              "tr": "Pazar",
+              "en": "Sunday",
+              "ar": "الأحد"
+            },
+            "time": {
+              "tr": "Kapalı",
+              "en": "Closed",
+              "ar": "مغلق"
+            }
+          }
+        ],
+        "legal": [
+          {
+            "text": {
+              "tr": "KVKK aydınlatma",
+              "en": "Privacy notice (KVKK)",
+              "ar": "إشعار حماية البيانات"
+            },
+            "href": "kisiselveriler"
+          },
+          {
+            "text": {
+              "tr": "Gizlilik",
+              "en": "Privacy policy",
+              "ar": "سياسة الخصوصية"
+            },
+            "href": "gizlilikpolitikasi"
+          },
+          {
+            "text": {
+              "tr": "Yasal uyarı",
+              "en": "Legal notice",
+              "ar": "إشعار قانوني"
+            },
+            "href": "yasaluyari"
+          }
+        ]
+      },
+      "data": [],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "hakkinda": "kısa tanıtım (dil sözlüğü; yoksa setting.description)",
+          "tel": "telefon (yoksa setting.phone)",
+          "eposta": "e-posta (yoksa setting.email)",
+          "adres": "adres (dil sözlüğü; yoksa setting.address)",
+          "services": "bağlantı listesi [{ name, href }] (footer-10)",
+          "hours": "çalışma saatleri [{ days, time }]",
+          "legal": "yasal bağlantılar [{ text, href }]",
+          "social": "sosyal hesaplar [{ ad, url }] (yoksa site ayarı)",
+          "rightsText": "telif satırı (yoksa @all-rights@)",
+          "nlTitle": "bülten başlığı (bülten formu yalnız başlık/metin + alıcı e-posta varken)"
+        }
+      },
+      "id": "pyqtyc",
+      "path": "alt-kitap-sirt",
+      "local": "footer",
+      "index": 29
     }
   ]
 }

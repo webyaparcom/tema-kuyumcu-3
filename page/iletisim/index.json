@@ -11,21 +11,21 @@
   "id": "iletisim",
   "url": "",
   "path": "iletisim",
-  "index": 3,
+  "index": 5,
   "icon": "call",
   "desing": {
     "header": [],
     "body": [
-      "zeyua4",
-      "k8mp01"
+      "nwu55w",
+      "t0rado"
     ],
     "footer": []
   },
   "pathnext": "",
   "description": {
-    "tr": "Adres, telefon ve çalışma saatleri.",
-    "en": "Address, phone and opening hours.",
-    "ar": "العنوان والهاتف وساعات العمل.",
+    "tr": "Telefon, WhatsApp, e-posta ve iletişim formu.",
+    "en": "Phone, WhatsApp, e-mail and contact form.",
+    "ar": "الهاتف وواتساب والبريد ونموذج التواصل.",
     "de": "Adresse, Telefon und Öffnungszeiten.",
     "ru": "Адрес, телефон и часы работы."
   },
@@ -43,13 +43,13 @@
     "ru": "Контакты"
   },
   "keyword": {
-    "tr": "iletişim",
-    "en": "contact",
-    "ar": "اتصال",
+    "tr": "iletişim, randevu",
+    "en": "contact, appointment",
+    "ar": "اتصال، موعد",
     "de": "Kontakt",
     "ru": "контакты"
   },
   "text": {},
-  "update": "2026-11-16T16:19:50.261Z",
+  "update": "2026-12-03T21:50:57.270Z",
   "date": "2026-10-30"
 }

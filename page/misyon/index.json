@@ -33,9 +33,9 @@
   "index": 0,
   "url": "",
   "text": {
-    "tr": "<h2>Misyonumuz</h2>\n<p>Altını göz önünde tartmak, ayarı, gramı ve işçiliği ayrı ayrı yazmak.</p>",
-    "en": "<h2>Our mission</h2>\n<p>To weigh gold in plain sight and state karat, weight and making charge separately.</p>",
-    "ar": "<h2>مهمتنا</h2>\n<p>وزن الذهب أمام الزبون وكتابة العيار والوزن والمصنعية كلٌّ على حدة.</p>",
+    "tr": "<h2>Misyonumuz</h2>\n<p>Altını önünüzde tartmak, işi yazılı fişle teslim etmek.</p>",
+    "en": "<h2>Our mission</h2>\n<p>To weigh gold in front of you and hand over every job with a written slip.</p>",
+    "ar": "<h2>مهمتنا</h2>\n<p>أن نزن الذهب أمامك ونسلّم كل عمل بإيصال مكتوب.</p>",
     "de": "<h2>Unsere Mission</h2>\n<p>Gold vor Ihren Augen zu wiegen und Feingehalt, Gramm und Verarbeitung getrennt auszuweisen.</p>",
     "ru": "<h2>Наша миссия</h2>\n<p>Взвешивать золото на ваших глазах и указывать пробу, граммы и работу отдельно.</p>"
   },
@@ -47,7 +47,7 @@
     "ru": "Миссия"
   },
   "date": "2026-11-16T16:04:58.247Z",
-  "update": "2026-11-16T16:19:50.266Z",
+  "update": "2026-12-03T21:50:57.283Z",
   "sablonIzi": "a8a6ac234dced5af",
   "sablonIziDil": {
     "en": "3f5f6c628dec679f",

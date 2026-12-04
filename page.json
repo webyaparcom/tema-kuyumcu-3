@@ -1,40 +1,10 @@
 {
   "data": [
     {
-      "id": "w1yax4u1mg",
       "name": {
-        "tr": "Koleksiyon",
-        "en": "Collection",
-        "ar": "المجموعة",
-        "de": "Kollektion",
-        "ru": "Коллекция"
-      },
-      "description": {
-        "tr": "Koleksiyon ve temsilî başlangıç fiyatları.",
-        "en": "Collection and representative starting prices.",
-        "ar": "المجموعة وأسعار البداية التمثيلية.",
-        "de": "Kollektion und symbolische Einstiegspreise.",
-        "ru": "Коллекция и ориентировочные стартовые цены."
-      },
-      "path": "hizmetler",
-      "icon": "diamond",
-      "category": "",
-      "status": "play",
-      "desing": {
-        "header": [],
-        "body": [
-          "71gznm",
-          "hpbofb"
-        ],
-        "footer": []
-      },
-      "index": 0
-    },
-    {
-      "name": {
-        "tr": "Atölye",
-        "en": "Atelier",
-        "ar": "الأتيليه",
+        "tr": "Hakkımızda",
+        "en": "About Us",
+        "ar": "من نحن",
         "de": "Workshop",
         "ru": "Воркшоп"
       },
@@ -43,54 +13,132 @@
       "path": "hakkimizda",
       "category": "",
       "url": "",
-      "index": 1,
+      "index": 0,
       "icon": "info",
       "desing": {
         "header": [],
         "body": [
-          "jywupc",
-          "1kb49r"
+          "gb12a6",
+          "kf5gsn"
         ],
         "footer": []
       },
       "pathnext": "",
       "description": {
-        "tr": "Ölçüden onarıma atölye felsefesi.",
-        "en": "The atelier philosophy from sizing to repair.",
-        "ar": "فلسفة الأتيليه من المقاس إلى الإصلاح.",
+        "tr": "1968'den beri Bursa Kapalıçarşı'da üç kuşak sarraflık (kurgusal).",
+        "en": "Three generations of goldsmithing in the Bursa Grand Bazaar since 1968 (fictional).",
+        "ar": "ثلاثة أجيال من الصياغة في السوق المسقوف ببورصة منذ 1968 (افتراضي).",
         "de": "Atelier-Philosophie von der Passform bis zur Reparatur.",
         "ru": "Философия ателье: от подбора размера до ремонта."
       }
     },
     {
-      "id": "gsdfa99hyl",
+      "id": "zzf0nv3sxt",
       "name": {
-        "tr": "Ekspertiz",
-        "en": "Appraisal",
-        "ar": "التقييم",
-        "de": "Gutachten",
-        "ru": "Экспертиза"
+        "tr": "Koleksiyonlar",
+        "en": "Collections",
+        "ar": "المجموعات"
       },
       "description": {
-        "tr": "Altın ekspertizi ve bozdurma talebi (demo).",
-        "en": "Gold appraisal and buy-back request (demo).",
-        "ar": "طلب تقييم الذهب وبيعه (تجريبي).",
-        "de": "Goldschätzung und Ankaufsanfrage (Demo).",
-        "ru": "Оценка золота и запрос на выкуп (демо)."
+        "tr": "Bilezik, kolye, set ve ziynet altını: ayar, gram ve işçilik bilgisiyle.",
+        "en": "Bangles, necklaces, sets and gold coins with karat, weight and labour details.",
+        "ar": "أساور وقلائد وأطقم وليرات ذهبية مع العيار والوزن والمصنعية."
       },
-      "path": "teklif-al",
-      "icon": "balance",
+      "path": "koleksiyonlar",
+      "icon": "diamond",
       "category": "",
       "status": "play",
       "desing": {
         "header": [],
         "body": [
-          "1kb49r",
-          "zeyua4"
+          "cp3qqn",
+          "kf5gsn"
+        ],
+        "footer": []
+      },
+      "index": 1
+    },
+    {
+      "id": "w1yax4u1mg",
+      "name": {
+        "tr": "Hizmetler",
+        "en": "Services",
+        "ar": "خدماتنا",
+        "de": "Kollektion",
+        "ru": "Коллекция"
+      },
+      "description": {
+        "tr": "Takı tamiri, ölçü ayarı, özel tasarım ve altın alım-satım.",
+        "en": "Jewellery repair, resizing, custom design and gold trading.",
+        "ar": "تصليح المجوهرات وتعديل المقاس والتصميم الخاص وتجارة الذهب.",
+        "de": "Kollektion und symbolische Einstiegspreise.",
+        "ru": "Коллекция и ориентировочные стартовые цены."
+      },
+      "path": "hizmetler",
+      "icon": "build",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "gp3os8",
+          "t0rado"
         ],
         "footer": []
       },
       "index": 2
+    },
+    {
+      "id": "kxwb6wmhbs",
+      "name": {
+        "tr": "Atölye",
+        "en": "Workshop",
+        "ar": "الورشة"
+      },
+      "description": {
+        "tr": "Atölyeden yakın çekimler: tamir, ölçü ve döküm (temsilî görseller).",
+        "en": "Close-ups from the workshop: repair, sizing and casting (representative images).",
+        "ar": "لقطات قريبة من الورشة: تصليح ومقاسات وصب (صور تمثيلية)."
+      },
+      "path": "atolye",
+      "icon": "photo_library",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "1x8oh8",
+          "gb12a6"
+        ],
+        "footer": []
+      },
+      "index": 3
+    },
+    {
+      "id": "g4p2x3pev4",
+      "name": {
+        "tr": "Şubeler",
+        "en": "Branches",
+        "ar": "الفروع"
+      },
+      "description": {
+        "tr": "Kapalıçarşı merkez, Nilüfer şubesi ve atölye adresleri.",
+        "en": "Addresses of the Grand Bazaar main shop, Nilufer branch and the workshop.",
+        "ar": "عناوين المتجر الرئيسي في السوق المسقوف وفرع نيلوفر والورشة."
+      },
+      "path": "subeler",
+      "icon": "storefront",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "t0rado",
+          "k8mp01"
+        ],
+        "footer": []
+      },
+      "index": 4
     },
     {
       "name": {
@@ -105,24 +153,54 @@
       "path": "iletisim",
       "category": "",
       "url": "",
-      "index": 3,
+      "index": 5,
       "icon": "call",
       "desing": {
         "header": [],
         "body": [
-          "zeyua4",
-          "k8mp01"
+          "nwu55w",
+          "t0rado"
         ],
         "footer": []
       },
       "pathnext": "",
       "description": {
-        "tr": "Adres, telefon ve çalışma saatleri.",
-        "en": "Address, phone and opening hours.",
-        "ar": "العنوان والهاتف وساعات العمل.",
+        "tr": "Telefon, WhatsApp, e-posta ve iletişim formu.",
+        "en": "Phone, WhatsApp, e-mail and contact form.",
+        "ar": "الهاتف وواتساب والبريد ونموذج التواصل.",
         "de": "Adresse, Telefon und Öffnungszeiten.",
         "ru": "Адрес, телефон и часы работы."
       }
+    },
+    {
+      "id": "gsdfa99hyl",
+      "name": {
+        "tr": "Teklif al",
+        "en": "Get a quote",
+        "ar": "اطلب عرض سعر",
+        "de": "Gutachten",
+        "ru": "Экспертиза"
+      },
+      "description": {
+        "tr": "",
+        "en": "",
+        "ar": "",
+        "de": "Goldschätzung und Ankaufsanfrage (Demo).",
+        "ru": "Оценка золота и запрос на выкуп (демо)."
+      },
+      "path": "teklif-al",
+      "icon": "balance",
+      "category": "",
+      "status": "pause",
+      "desing": {
+        "header": [],
+        "body": [
+          "1kb49r",
+          "zeyua4"
+        ],
+        "footer": []
+      },
+      "index": 6
     }
   ],
   "desc": []

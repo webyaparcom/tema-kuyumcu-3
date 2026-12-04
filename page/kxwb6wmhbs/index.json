@@ -1,0 +1,40 @@
+{
+  "id": "kxwb6wmhbs",
+  "name": {
+    "tr": "Atölye",
+    "en": "Workshop",
+    "ar": "الورشة"
+  },
+  "description": {
+    "tr": "Atölyeden yakın çekimler: tamir, ölçü ve döküm (temsilî görseller).",
+    "en": "Close-ups from the workshop: repair, sizing and casting (representative images).",
+    "ar": "لقطات قريبة من الورشة: تصليح ومقاسات وصب (صور تمثيلية)."
+  },
+  "keyword": {
+    "tr": "kuyumcu atölyesi, tamir, döküm",
+    "en": "jewellery workshop, repair, casting",
+    "ar": "ورشة صياغة، تصليح، صب"
+  },
+  "path": "atolye",
+  "icon": "photo_library",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "1x8oh8",
+      "gb12a6"
+    ],
+    "footer": []
+  },
+  "index": 3,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Atölye",
+    "en": "Workshop",
+    "ar": "الورشة"
+  },
+  "date": "2026-12-03T14:11:59.237Z",
+  "update": "2026-12-03T21:50:57.263Z"
+}

@@ -1,48 +1,48 @@
 {
   "id": "w1yax4u1mg",
   "name": {
-    "tr": "Koleksiyon",
-    "en": "Collection",
-    "ar": "المجموعة",
+    "tr": "Hizmetler",
+    "en": "Services",
+    "ar": "خدماتنا",
     "de": "Kollektion",
     "ru": "Коллекция"
   },
   "description": {
-    "tr": "Koleksiyon ve temsilî başlangıç fiyatları.",
-    "en": "Collection and representative starting prices.",
-    "ar": "المجموعة وأسعار البداية التمثيلية.",
+    "tr": "Takı tamiri, ölçü ayarı, özel tasarım ve altın alım-satım.",
+    "en": "Jewellery repair, resizing, custom design and gold trading.",
+    "ar": "تصليح المجوهرات وتعديل المقاس والتصميم الخاص وتجارة الذهب.",
     "de": "Kollektion und symbolische Einstiegspreise.",
     "ru": "Коллекция и ориентировочные стартовые цены."
   },
   "keyword": {
-    "tr": "yüzük, bilezik, kolye, küpe",
-    "en": "ring, bangle, necklace, earrings",
-    "ar": "خاتم، سوار، قلادة، أقراط",
+    "tr": "takı tamiri, yüzük ölçü ayarı, özel tasarım, altın bozdurma",
+    "en": "jewellery repair, ring resizing, custom design, sell gold",
+    "ar": "تصليح المجوهرات، تعديل مقاس الخاتم، تصميم خاص، بيع الذهب",
     "de": "Ring, Armband, Kette, Ohrringe",
     "ru": "кольцо, браслет, колье, серьги"
   },
   "path": "hizmetler",
-  "icon": "diamond",
+  "icon": "build",
   "category": "",
   "status": "play",
   "desing": {
     "header": [],
     "body": [
-      "71gznm",
-      "hpbofb"
+      "gp3os8",
+      "t0rado"
     ],
     "footer": []
   },
-  "index": 0,
+  "index": 2,
   "url": "",
   "text": {},
   "title": {
-    "tr": "Koleksiyon",
-    "en": "Collection",
-    "ar": "المجموعة",
+    "tr": "Hizmetler",
+    "en": "Services",
+    "ar": "خدماتنا",
     "de": "Kollektion",
     "ru": "Коллекция"
   },
   "date": "2026-11-16T16:04:58.381Z",
-  "update": "2026-11-16T16:19:50.249Z"
+  "update": "2026-12-03T21:50:57.259Z"
 }

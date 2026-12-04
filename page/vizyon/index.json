@@ -33,9 +33,9 @@
   "index": 1,
   "url": "",
   "text": {
-    "tr": "<h2>Vizyonumuz</h2>\n<p>Çarşının el işi geleneğini şeffaf fiyatla sürdüren atölye olmak.</p>",
-    "en": "<h2>Our vision</h2>\n<p>To be the atelier that carries the bazaar's handcraft tradition on with transparent pricing.</p>",
-    "ar": "<h2>رؤيتنا</h2>\n<p>أن نكون الأتيليه الذي يواصل تقاليد السوق اليدوية بأسعار شفافة.</p>",
+    "tr": "<h2>Vizyonumuz</h2>\n<p>Bursa'da tamir ve özel tasarımda ilk akla gelen usta tezgâhı olmak.</p>",
+    "en": "<h2>Our vision</h2>\n<p>To be the first master's bench that comes to mind in Bursa for repair and custom design.</p>",
+    "ar": "<h2>رؤيتنا</h2>\n<p>أن نكون أول طاولة صائغ تخطر في البال في بورصة للتصليح والتصميم الخاص.</p>",
     "de": "<h2>Unsere Vision</h2>\n<p>Eine Werkstatt zu sein, die die Handwerkstradition des Basars mit transparenten Preisen fortführt.</p>",
     "ru": "<h2>Наше видение</h2>\n<p>Быть мастерской, продолжающей ремесленную традицию базара с прозрачными ценами.</p>"
   },
@@ -47,7 +47,7 @@
     "ru": "Видение"
   },
   "date": "2026-11-16T16:04:58.247Z",
-  "update": "2026-11-16T16:19:50.267Z",
+  "update": "2026-12-03T21:50:57.288Z",
   "sablonIzi": "c3ebee5f049bdfb4",
   "sablonIziDil": {
     "en": "67bb554c6c4d5984",
